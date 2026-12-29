@@ -1,8 +1,9 @@
 <!-- Generated from profile.json. See SETUP.md for customization. -->
 <div align="center">
 <img src="./assets/header.svg" alt="Xennus — Arch Linux &amp; Hyprland" width="100%" />
-<p><strong>Soe Moe Kyaw (soemoekyaw)</strong> — Creative Full-Stack &amp; 3D Web Developer · Taungoo, Myanmar</p>
-<p><a href="https://soemoekyaw.vercel.app"><img src="https://img.shields.io/badge/Portfolio-soemoekyaw.vercel.app-22D3EE?style=for-the-badge&amp;labelColor=0D1117" alt="Soe Moe Kyaw Portfolio" /></a> · <a href="mailto:xennus.dev@gmail.com"><img src="https://img.shields.io/badge/Email-FF79C6?style=for-the-badge&amp;labelColor=0D1117" alt="Email" /></a> · <a href="https://t.me/kazue352"><img src="https://img.shields.io/badge/Telegram-FF79C6?style=for-the-badge&amp;labelColor=0D1117" alt="Telegram" /></a></p>
+<p><em>Soe Moe Kyaw (soemoekyaw) — Creative Full-Stack &amp; 3D Web Developer · UNITECH Hackathon 2026 Champion</em></p>
+<p>Taungoo, Myanmar · Asia/Yangon</p>
+<p><a href="https://soemoekyaw.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF79C6?style=for-the-badge&amp;labelColor=0D1117" alt="Portfolio" /></a> · <a href="mailto:xennus.dev@gmail.com"><img src="https://img.shields.io/badge/Email-FF79C6?style=for-the-badge&amp;labelColor=0D1117" alt="Email" /></a> · <a href="https://t.me/kazue352"><img src="https://img.shields.io/badge/Telegram-FF79C6?style=for-the-badge&amp;labelColor=0D1117" alt="Telegram" /></a></p>
 </div>
 
 ---
