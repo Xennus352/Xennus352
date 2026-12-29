@@ -2,9 +2,9 @@
   "name": "Xennus",
   "github_username": "Xennus352",
   "repository": "Xennus352/Xennus352",
-  "tagline": "",
+  "tagline": "Soe Moe Kyaw (soemoekyaw) — Creative Full-Stack & 3D Web Developer · UNITECH Hackathon 2026 Champion",
   "typing_lines": [],
-  "location": "",
+  "location": "Taungoo, Myanmar",
   "timezone": "Asia/Yangon",
   "currently": "",
   "setup": {
@@ -19,7 +19,7 @@
   },
   "milestones": [],
   "links": {
-    "Portfolio": "https://soemoekyaw-portfolio.netlify.app/",
+    "Portfolio": "https://soemoekyaw.vercel.app",
     "Email": "mailto:xennus.dev@gmail.com",
     "Telegram": "https://t.me/kazue352"
   },
